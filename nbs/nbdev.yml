@@ -1,14 +1,12 @@
 project:
   output-dir: _docs
-
 website:
-  title: "Back_End"
-  site-url: "https://bthek1.github.io/Back_End"
-  description: ""
+  title: Back_End
+  site-url: https://bthek1.github.io/Back_End
+  description: ''
   repo-branch: main
-  repo-url: "https://github.com/bthek1/Back_End"
-
+  repo-url: https://github.com/bthek1/Back_End
 format-links:
-  - html
-  - format: commonmark
-    text: Markdown
+- html
+- format: commonmark
+  text: Markdown
